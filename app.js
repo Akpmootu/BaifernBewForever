@@ -41,7 +41,8 @@ const ALL_SET_IMAGES = Object.values(SETS_IMAGES).flat();
 
 // Google Sheets API Web App URL (User will configure this)
 // For setup instructions, check google_sheets_script.js
-let GOOGLE_SHEETS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwSc554u7VLgxybz7x-LkMIpM0c6qfzKmhPnZdgJqzTUsMWbRBznALFor3kB52Odyx0/exec"; 
+// Sample card: RSVP is demo-only and sends nothing anywhere.
+let GOOGLE_SHEETS_WEBAPP_URL = ""; 
 
 // 2. DOM ELEMENTS
 const envelopeCover = document.getElementById("envelope-cover");
@@ -570,7 +571,7 @@ rsvpForm.addEventListener("submit", (e) => {
     // Fallback Mock Mode (so user can verify immediately)
     setTimeout(() => {
       console.log("Mock RSVP Submission:", formData);
-      showSubmissionResult(true, "ระบบกำลังแสดงผลแบบจำลอง (Mock): บันทึกข้อมูล RSVP ของท่านสำเร็จแล้ว! (กรุณาตั้งค่า Google Sheets API ในภายหลัง)");
+      showSubmissionResult(true, "ขอบคุณค่ะ (การ์ดตัวอย่าง: ข้อมูลไม่ถูกส่งหรือบันทึกไปที่ใด)");
     }, 1500);
   }
 });
